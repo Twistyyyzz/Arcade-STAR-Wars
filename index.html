@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Звёздные Войны: Космический Бой</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <div class="hud">
+      <div>Счёт: <span id="score">0</span></div>
+      <div>Рекорд: <span id="highScore">0</span></div>
+      <div>Здоровье: <span id="health">100</span>%</div>
+    </div>
+
+    <canvas id="gameCanvas" width="400" height="600"></canvas>
+
+    <!-- Главное меню -->
+    <div id="startScreen" class="overlay">
+      <h1>ЗВЁЗДНЫЕ ВОЙНЫ</h1>
+      <h2>Космическая Битва</h2>
+      <p>Управление: <b>A/D</b> или <b>←/→</b> — движение.<br><b>Пробел</b> или <b>клик</b> — стрельба бластером.</p>
+      
+      <div class="section">
+        <h3>Сложность:</h3>
+        <button class="btn diff-btn active" data-diff="easy">Новичк</button>
+        <button class="btn diff-btn" data-diff="extreme">Экстрим</button>
+      </div>
+
+      <div class="section">
+        <h3>Корабль / Скин:</h3>
+        <div class="skins-grid">
+          <button class="btn skin-btn active" data-skin="default">X-Wing</button>
+          <button class="btn skin-btn" data-skin="lava">Лавовый Истребитель</button>
+          <button class="btn skin-btn" data-skin="ghost">Призрачный Сокол</button>
+        </div>
+      </div>
+
+      <button id="startBtn" class="btn primary">В БОЙ!</button>
+    </div>
+
+    <!-- Экран поражения -->
+    <div id="gameOverScreen" class="overlay hidden">
+      <h1>ИГРА ОКОНЧЕНА</h1>
+      <p>Твой счёт: <span id="finalScore">0</span></p>
+      <p>Рекорд: <span id="finalHighScore">0</span></p>
+      <button id="restartBtn" class="btn primary">ЕЩЁ РАЗ</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
