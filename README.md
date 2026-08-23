@@ -1,14 +1,13 @@
-# Звёздные Войны: Космический Бой
+# Star Wars: Space Combat
 
-Обновлённая игра с космическим дизайном, звуковыми эффектами и вражескими кораблями!
+An updated game featuring a space-themed design, sound effects, and enemy ships!
 
-## Что нового:
-1. **Космический фон:** Анимированные звёзды с эффектом движения.
-2. **Вражеские корабли:** Вместо кубиков теперь летают маленькие TIE-истребители и большие Звёздные Разрушители Империи.
-3. **Музыка и звуки:** Воспроизведение легендарной темы «Звёздных Войн» и звуков бластерных выстрелов через встроенный веб-синтезатор.
-4. **Обновлённые скины:** Истребитель X-Wing, Лавовый и Призрачный корабли.
+## What's new:
+1. **Space background:** Animated stars with a motion effect.
+2. **Enemy ships:** Instead of cubes, small TIE fighters and large Imperial Star Destroyers now fly across the screen.
+3. **Music and sounds:** Playback of the legendary *Star Wars* theme and blaster fire sounds via a built-in web synthesizer.
+4. **Updated skins:** X-Wing fighter, Lava ship, and Ghost ship.
 
-## Инструкция по запуску:
-1. Извлеките архив в любую удобную папку.
-2. Откройте `index.html` в вашем браузере.
-
+## How to run:
+1. Extract the archive to a folder of your choice.
+2. Open `index.html` in your browser
